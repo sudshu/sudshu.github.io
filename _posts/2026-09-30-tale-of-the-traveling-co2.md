@@ -11,7 +11,7 @@ thumbnail: /assets/writing/poem-640.jpg
 thumbnail_alt: "The first two lines of the poem"
 ---
 
-I wrote this poem in July 2025. It is about a question behind my work on CO<sub>2</sub> growth rates: how the long, careful record from surface stations compares with the fast, global view from satellites.
+I wrote this poem in July 2025 (rhyming with the help of AI). It is about a question behind my work on CO<sub>2</sub> growth rates: how the long, careful record from surface stations compares with the fast, global view from satellites.
 
 <div class="poem" markdown="0">
 <p><span class="line">In a quiet town, a CO<sub>2</sub> did reside,</span><span class="line">Dreaming of adventures and the world outside.</span><span class="line">She yearned to see Hawaii’s distant shore, 🏝️</span><span class="line">Where Mr. In Situ awaited—perfect to his core.</span></p>

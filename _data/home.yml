@@ -32,11 +32,13 @@ research:
       Satellites such as NASA's OCO-2 measure carbon dioxide all over the globe. I developed methods to estimate the growth rate of atmospheric CO<sub>2</sub> from satellite observations.
 
       They give an early, independent measure of how fast CO<sub>2</sub> is building up in the atmosphere, which, compared with emissions, shows how much of what we emit stays in the air.
+
+      I prepare monthly updates of these growth rates for the OCO Science Applications and Partnerships Center at Caltech: [oco.caltech.edu/growth-rate](https://oco.caltech.edu/growth-rate).
     papers:
       - "Pandey et al. (2024), *AGU Advances*. [doi:10.1029/2023AV001145](https://doi.org/10.1029/2023AV001145)"
       - "Pandey et al. (2025), *Nature Communications*. [doi:10.1038/s41467-025-61588-2](https://doi.org/10.1038/s41467-025-61588-2)"
       - "Pandey (2025), *AGU Advances*. [doi:10.1029/2025AV002085](https://doi.org/10.1029/2025AV002085)"
-      - "Pandey et al. (2026), preprint, under review. [doi:10.21203/rs.3.rs-9854768/v1](https://doi.org/10.21203/rs.3.rs-9854768/v1)"
+      - "Pandey et al. (2026), *Nature Geoscience*, accepted. Preprint: [doi:10.21203/rs.3.rs-9854768/v1](https://doi.org/10.21203/rs.3.rs-9854768/v1)"
     also_post: traveling-co2
     also_text: "a short poem about this work."
     figure:
